@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIX依頼について - tempamix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+        body { font-family: 'Noto Sans JP', sans-serif; background-color: #fdfbf7; color: #2d3748; }
+        .gradient-text { background: linear-gradient(to right, #4a5568, #ed8936); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .tab-active { border-bottom: 2px solid #ed8936; color: #2d3748; font-weight: 700; }
+        .tab-inactive { color: #718096; }
+        .step-line::before { content: ''; position: absolute; top: 0; bottom: 0; left: 15px; width: 2px; background: #e2e8f0; z-index: 0; }
+        .price-card:hover { transform: translateY(-4px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-tighter text-gray-800">🎙️ MIX依頼について</h1>
+            <nav class="hidden md:flex space-x-6 text-sm">
+                <a href="#prices" class="hover:text-orange-500 transition font-medium">料金表</a>
+                <a href="#flow" class="hover:text-orange-500 transition font-medium">流れ</a>
+                <a href="#template" class="hover:text-orange-500 transition font-medium">テンプレート</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <!-- Intro -->
+        <section class="text-center mb-16">
+            <h2 class="text-3xl font-extrabold mb-4 gradient-text">MIX依頼ポータル</h2>
+            <p class="text-gray-600 mb-8">個人・企業問わずお待ちしております。ご依頼はDMまたはメールへお願いいたします。</p>
+            <div class="flex justify-center gap-4">
+                <a href="https://x.com/utautai_te" target="_blank" class="px-6 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition shadow-lg">X (Twitter)</a>
+                <a href="mailto:tempamix@gmail.com" class="px-6 py-2 border border-gray-300 rounded-full hover:bg-50 transition shadow-sm font-medium">Mail</a>
+            </div>
+        </section>
+
+        <!-- Pricing List -->
+        <section id="prices" class="mb-16">
+            <h3 class="text-xl font-bold mb-8 border-l-4 border-orange-500 pl-4 text-gray-800">個人料金表</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 price-card">
+                    <div class="text-sm text-gray-500 mb-1 font-medium">フルコーラス</div>
+                    <div class="text-2xl font-bold text-gray-800">15,000<span class="text-base ml-1 font-normal">円</span></div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 price-card">
+                    <div class="text-sm text-gray-500 mb-1 font-medium">ワンコーラス</div>
+                    <div class="text-2xl font-bold text-gray-800">7,000<span class="text-base ml-1 font-normal">円</span></div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 price-card">
+                    <div class="text-sm text-gray-500 mb-1 font-medium">ショート用（サビのみ等）</div>
+                    <div class="text-2xl font-bold text-gray-800">5,000<span class="text-base ml-1 font-normal">円</span></div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 price-card border-orange-200 bg-orange-50/30">
+                    <div class="text-sm text-gray-500 mb-1 font-medium">コラボ</div>
+                    <div class="text-2xl font-bold text-gray-800">要相談</div>
+                </div>
+            </div>
+            <p class="text-sm text-gray-400 mt-6 text-center">※上記料金にはエディット、マスタリング作業が含まれます。</p>
+        </section>
+
+        <!-- Flow -->
+        <section id="flow" class="mb-16">
+            <h3 class="text-xl font-bold mb-8 text-center text-gray-800">ご依頼の流れ</h3>
+            <div class="relative pl-8 space-y-8 step-line">
+                <div class="relative z-10">
+                    <div class="absolute -left-8 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm">1</div>
+                    <h4 class="font-bold text-gray-800">お問い合わせ</h4>
+                    <p class="text-sm text-gray-600">テンプレートを送付後、24時間以内に返信します。</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="absolute -left-8 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm">2</div>
+                    <h4 class="font-bold text-gray-800">音源確認・確定</h4>
+                    <p class="text-sm text-gray-600">受領可能な場合、依頼確定となります。これ以降のキャンセルは半額を頂戴します。</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="absolute -left-8 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm">3</div>
+                    <h4 class="font-bold text-gray-800">制作・お支払い</h4>
+                    <p class="text-sm text-gray-600">納期1〜3週間で初稿。提出直前に銀行振込をお願いします。</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="absolute -left-8 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm">4</div>
+                    <h4 class="font-bold text-gray-800">修正・納品</h4>
+                    <p class="text-sm text-gray-600">入金確認後に初稿送付。5回まで無料修正対応。６回目以降は＋¥1000。その後完成品のお渡し。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guidelines (Tabs) -->
+        <section class="mb-16">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="flex border-b">
+                    <button onclick="switchTab('data')" id="tabBtn-data" class="flex-1 py-4 text-sm font-medium tab-active transition-all focus:outline-none">📁 送付データ</button>
+                    <button onclick="switchTab('notes')" id="tabBtn-notes" class="flex-1 py-4 text-sm font-medium tab-inactive transition-all focus:outline-none">⚠️ 注意事項</button>
+                </div>
+                <div class="p-8">
+                    <div id="content-data" class="space-y-4">
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex items-start">
+                                <span class="text-orange-500 mr-2 font-bold">●</span>
+                                <div>無加工のWAVボーカル音源(44.1kHz/16bit以上)、書き出したインスト音源、ダウンロードしたそのままのinst音源</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-500 mr-2 font-bold">●</span>
+                                <div>Gigafile便等（期限は最長設定）でお送りください</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="content-notes" class="hidden space-y-4">
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex items-start"><span class="text-red-500 mr-2 font-bold">●</span>完パケ後の追加データ（パラ等）の送付はできません。</li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 font-bold">●</span>不備を除き、納品後のトラブル・紛失の責任は負えません</li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 font-bold">●</span>修正6回目以降は +1,000円頂戴します</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Template Generator -->
+        <section id="template" class="mb-16">
+            <h3 class="text-xl font-bold mb-2 text-center text-gray-800">依頼用テンプレート作成</h3>
+            <p class="text-sm text-gray-500 text-center mb-6 px-4 leading-relaxed">
+                ライブ用パラ、ボーカルオンリー等のデータが必要な場合は、<br class="hidden sm:block">テンプレートの 「ご要望」に記載してください。
+            </p>
+            
+            <div class="bg-gray-800 rounded-2xl p-6 sm:p-8 text-white shadow-xl">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <div class="space-y-1">
+                            <label class="text-xs text-gray-400 ml-1">曲名</label>
+                            <input id="in-name" type="text" placeholder="楽曲タイトル" class="w-full bg-gray-700 border-none rounded-md p-2 text-sm focus:ring-2 focus:ring-orange-500 outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs text-gray-400 ml-1">原曲URL</label>
+                            <input id="in-orig" type="text" placeholder="YouTube, niconico等" class="w-full bg-gray-700 border-none rounded-md p-2 text-sm focus:ring-2 focus:ring-orange-500 outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs text-gray-400 ml-1">BPM / キー</label>
+                            <input id="in-key" type="text" placeholder="例: 170 / +2" class="w-full bg-gray-700 border-none rounded-md p-2 text-sm focus:ring-2 focus:ring-orange-500 outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs text-gray-400 ml-1">ご要望</label>
+                            <textarea id="in-req" placeholder="なければ「お任せ」と入力されます" class="w-full bg-gray-700 border-none rounded-md p-2 text-sm h-24 focus:ring-2 focus:ring-orange-500 outline-none"></textarea>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="text-xs text-gray-400 mb-1 ml-1">プレビュー</div>
+                        <textarea id="previewArea" readonly class="flex-grow bg-gray-900 rounded-md p-4 text-xs font-mono text-gray-300 border border-gray-700 mb-4 outline-none resize-none leading-relaxed"></textarea>
+                        <button onclick="copyToClipboard()" id="copyBtn" class="w-full py-3 bg-orange-500 hover:bg-orange-600 rounded-md font-bold transition shadow-md active:scale-95 flex items-center justify-center">
+                            コピーする
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 border-t border-gray-100 text-center text-xs text-gray-400">
+        <p>&copy; tempamix - MIX Request Portal</p>
+    </footer>
+
+    <script>
+        // Tab Switching Logic
+        function switchTab(target) {
+            ['data', 'notes'].forEach(t => {
+                const content = document.getElementById('content-' + t);
+                const btn = document.getElementById('tabBtn-' + t);
+                
+                if (t === target) {
+                    content.classList.remove('hidden');
+                    btn.className = "flex-1 py-4 text-sm font-medium tab-active transition-all focus:outline-none";
+                } else {
+                    content.classList.add('hidden');
+                    btn.className = "flex-1 py-4 text-sm font-medium tab-inactive transition-all focus:outline-none";
+                }
+            });
+        }
+
+        // Template Generation Logic
+        function updateTemplate() {
+            const song = document.getElementById('in-name').value || "---";
+            const orig = document.getElementById('in-orig').value || "---";
+            const key = document.getElementById('in-key').value || "---";
+            const req = document.getElementById('in-req').value || "なければお任せ";
+            
+            const text = `曲名：${song}\n原曲URL：${orig}\n歌唱音源URL：(ここにURL)\nBPM / キー：${key}\nご要望：${req}`;
+            document.getElementById('previewArea').value = text;
+        }
+
+        // Clipboard Logic
+        function copyToClipboard() {
+            const area = document.getElementById('previewArea');
+            const btn = document.getElementById('copyBtn');
+            area.select();
+            document.execCommand('copy');
+            
+            const originalText = btn.innerText;
+            btn.innerText = 'コピーしました！';
+            btn.classList.replace('bg-orange-500', 'bg-green-500');
+            
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.replace('bg-green-500', 'bg-orange-500');
+            }, 2000);
+        }
+
+        // Setup Event Listeners
+        ['in-name', 'in-orig', 'in-key', 'in-req'].forEach(id => {
+            document.getElementById(id).addEventListener('input', updateTemplate);
+        });
+
+        // Initialize template on load
+        window.onload = updateTemplate;
+    </script>
+</body>
+</html>
